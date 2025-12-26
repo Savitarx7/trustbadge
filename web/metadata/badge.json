@@ -1,0 +1,12 @@
+{
+  "name": "Trust Badge",
+  "symbol": "OCR",
+  "description": "Non-transferable on-chain credential issued by the On-Chain Registry (OCR). This wallet is registered with the OCR.",
+  "image": "https://raw.githubusercontent.com/Savitarx7/trustbadge/main/web/metadata/trustbadge.png",
+  "attributes": [
+    { "trait_type": "Issuer", "value": "On-Chain Registry (OCR)" },
+    { "trait_type": "Type", "value": "Non-transferable" },
+    { "trait_type": "Standard", "value": "Token-2022" },
+    { "trait_type": "Status", "value": "Registered" }
+  ]
+}

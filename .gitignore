@@ -1,0 +1,19 @@
+# Environment files
+backend/.env
+backend/.env.devnet
+
+# Keys and secrets
+backend/treasury*.json
+
+# Runtime data and logs
+backend/data/
+server-logs/
+*.log
+
+# Build output
+backend/dist/
+**/node_modules/
+
+# OS junk
+.DS_Store
+Thumbs.db
